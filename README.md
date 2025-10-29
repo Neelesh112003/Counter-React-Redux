@@ -1,1 +1,1 @@
-![React Counter Demo](public/React%20Counter.gif)
+![React Counter Demo](React%20Counter.gif)
