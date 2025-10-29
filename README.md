@@ -1,0 +1,1 @@
+![React Counter Demo](public/React%20Counter.gif)
